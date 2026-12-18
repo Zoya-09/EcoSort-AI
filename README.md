@@ -90,6 +90,11 @@ flowchart TD
     L --> M[Streamlit Application]
 ```
 
+## Live Demo
+
+[Launch EcoSort AI](https://ecosort-ai-2.streamlit.app/)
+
+
 ## Methodology
 
 ### 1. Data Quality Assessment
