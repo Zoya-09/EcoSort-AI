@@ -1,0 +1,12 @@
+{
+    "model": "Fine-tuned MobileNetV3-Small",
+    "test_images": 4901,
+    "accuracy": 0.892470924301163,
+    "macro_precision": 0.8624371907625772,
+    "macro_recall": 0.8730102849829425,
+    "macro_f1": 0.8675454983383737,
+    "confidence_threshold": 0.45,
+    "automatic_sorting_coverage": 0.9726586410936544,
+    "accepted_prediction_accuracy": 0.907698762324313,
+    "manual_review_rate": 0.027341358906345592
+}
